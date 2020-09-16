@@ -1,2 +1,2 @@
 * About
-* [Resources](#government-forms)
+* [Resources](#resources)
