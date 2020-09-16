@@ -1,5 +1,3 @@
-# Resources
-
 ## UK Government open source solutions
 ### X-gov “form builders”
 - [DFE form builder](https://github.com/DFE-Digital/govuk_design_system_formbuilder)
