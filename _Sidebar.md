@@ -1,2 +1,2 @@
 * About
-* [Resources](Resources)
+* [Resources](/Resources)
