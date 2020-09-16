@@ -1,3 +1,2 @@
 * About
-* [Form builders](#government-forms)
-* Resources
+* [Resources](#government-forms)
